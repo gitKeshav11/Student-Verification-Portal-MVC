@@ -1,0 +1,12 @@
+C:\Users\kesha\OneDrive\Desktop\StudentPortalMVC\StudentPortalMVC\obj\Release\net10.0\PubTmp\Out\StudentPortalMVC.exe
+C:\Users\kesha\OneDrive\Desktop\StudentPortalMVC\StudentPortalMVC\obj\Release\net10.0\PubTmp\Out\appsettings.Development.json
+C:\Users\kesha\OneDrive\Desktop\StudentPortalMVC\StudentPortalMVC\obj\Release\net10.0\PubTmp\Out\appsettings.json
+C:\Users\kesha\OneDrive\Desktop\StudentPortalMVC\StudentPortalMVC\obj\Release\net10.0\PubTmp\Out\StudentPortalMVC.dll
+C:\Users\kesha\OneDrive\Desktop\StudentPortalMVC\StudentPortalMVC\obj\Release\net10.0\PubTmp\Out\StudentPortalMVC.runtimeconfig.json
+C:\Users\kesha\OneDrive\Desktop\StudentPortalMVC\StudentPortalMVC\obj\Release\net10.0\PubTmp\Out\StudentPortalMVC.pdb
+C:\Users\kesha\OneDrive\Desktop\StudentPortalMVC\StudentPortalMVC\obj\Release\net10.0\PubTmp\Out\Microsoft.EntityFrameworkCore.dll
+C:\Users\kesha\OneDrive\Desktop\StudentPortalMVC\StudentPortalMVC\obj\Release\net10.0\PubTmp\Out\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\kesha\OneDrive\Desktop\StudentPortalMVC\StudentPortalMVC\obj\Release\net10.0\PubTmp\Out\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\kesha\OneDrive\Desktop\StudentPortalMVC\StudentPortalMVC\obj\Release\net10.0\PubTmp\Out\MySqlConnector.dll
+C:\Users\kesha\OneDrive\Desktop\StudentPortalMVC\StudentPortalMVC\obj\Release\net10.0\PubTmp\Out\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\kesha\OneDrive\Desktop\StudentPortalMVC\StudentPortalMVC\obj\Release\net10.0\PubTmp\Out\StudentPortalMVC.deps.json

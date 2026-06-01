@@ -1,0 +1,129 @@
+﻿@model StudentPortalMVC.Models.User
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Same Pure Jet Black Space with Crisp Sharp Stars */
+        .pure-black-space {
+        background-color: #000000;
+        background-image: radial-gradient(white, rgba(255,255,255,.3) 1px, transparent 20px), radial-gradient(white, rgba(255,255,255,.25) 1.5px, transparent 30px), radial-gradient(white, rgba(255,255,255,.2) 1px, transparent 20px), radial-gradient(rgba(255,255,255,0.9), rgba(255,255,255,.1) 2px, transparent 40px);
+        background-size: 350px 350px, 450px 450px, 250px 250px, 600px 600px;
+        background-position: 0 0, 150px 250px, 70px 120px, 400px 100px;
+        }
+
+        /* Clean Glassmorphism for the Registration Card */
+        .glass-card {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
+        }
+    </style>
+</head>
+<body class="pure-black-space min-h-screen flex items-center justify-center p-4 m-0">
+
+    <div class="glass-card p-8 rounded-2xl w-full max-w-2xl border border-gray-200 my-6 transition-all duration-300 transform hover:scale-[1.005]">
+
+        <h2 class="text-2xl font-bold text-center text-gray-800 mb-2 tracking-wide">Student Registration</h2>
+        <p class="text-center text-sm text-gray-500 mb-6">"Fill in the details to create your account."</p>
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="bg-red-100 border border-red-400 text-red-700 px-4 py-2 rounded-lg text-sm mb-4 text-center font-medium">
+                @ViewBag.Error
+            </div>
+        }
+
+        <form asp-action="Register" asp-controller="Auth" method="post" class="space-y-4">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Username <span class="text-red-500">*</span></label>
+                    <input type="text" asp-for="Username" placeholder="Unique username" required
+                           class="mt-1 block w-full p-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-none transition-all text-sm" />
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Password <span class="text-red-500">*</span></label>
+                    <input type="password" asp-for="Password" placeholder="Strong password" required
+                           class="mt-1 block w-full p-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-none transition-all text-sm" />
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">First Name <span class="text-red-500">*</span></label>
+                    <input type="text" asp-for="FirstName" placeholder="Enter first name" required
+                           class="mt-1 block w-full p-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-none transition-all text-sm" />
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Last Name <span class="text-red-500">*</span></label>
+                    <input type="text" asp-for="LastName" placeholder="Enter last name" required
+                           class="mt-1 block w-full p-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-none transition-all text-sm" />
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Email Address <span class="text-red-500">*</span></label>
+                    <input type="email" asp-for="Email" placeholder="example@mail.com" required
+                           class="mt-1 block w-full p-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-none transition-all text-sm" />
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Mobile Number <span class="text-red-500">*</span></label>
+                    <input type="tel" asp-for="Mobile" placeholder="10-digit number" required
+                           class="mt-1 block w-full p-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-none transition-all text-sm" />
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">State <span class="text-red-500">*</span></label>
+                    <input type="text" asp-for="State" placeholder="e.g. Uttar Pradesh" required
+                           class="mt-1 block w-full p-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-none transition-all text-sm" />
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">City <span class="text-red-500">*</span></label>
+                    <input type="text" asp-for="City" placeholder="e.g. Aligarh" required
+                           class="mt-1 block w-full p-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-none transition-all text-sm" />
+                </div>
+
+                <div class="md:col-span-2">
+                    <label class="block text-sm font-medium text-gray-700">Pin Code <span class="text-red-500">*</span></label>
+                    <input type="text" asp-for="PinCode" placeholder="e.g. 202001" required
+                           class="mt-1 block w-full p-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-none transition-all text-sm" />
+                </div>
+
+                <div class="md:col-span-2">
+                    <label class="block text-sm font-medium text-gray-700">Full Address <span class="text-red-500">*</span></label>
+                    <textarea asp-for="Address" rows="3" placeholder="Enter your complete home address" required
+                              class="mt-1 block w-full p-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-none transition-all text-sm"></textarea>
+                </div>
+
+            </div>
+
+            <button type="submit" class="w-full bg-blue-600 text-white p-3 rounded-xl hover:bg-blue-700 transition font-semibold shadow-md mt-4">
+                Register & Create Account
+            </button>
+        </form>
+
+        <div class="mt-5 text-center">
+            <p class="text-sm text-gray-600">
+                Already have an account?
+                <a asp-action="Login" asp-controller="Auth" class="text-blue-600 hover:underline font-semibold">
+                    Login karein
+                </a>
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Student Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Pure Jet Black Space with Crisp Sharp Stars */
+        .pure-black-space {
+        background-color: #000000;
+        background-image: radial-gradient(white, rgba(255,255,255,.3) 1px, transparent 20px), radial-gradient(white, rgba(255,255,255,.25) 1.5px, transparent 30px), radial-gradient(white, rgba(255,255,255,.2) 1px, transparent 20px), radial-gradient(rgba(255,255,255,0.9), rgba(255,255,255,.1) 2px, transparent 40px);
+        background-size: 350px 350px, 450px 450px, 250px 250px, 600px 600px;
+        background-position: 0 0, 150px 250px, 70px 120px, 400px 100px;
+        }
+
+        /* Clean Glassmorphism for the Login Card over Black */
+        .glass-card {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
+        }
+    </style>
+</head>
+<body class="pure-black-space min-h-screen flex items-center justify-center p-4 m-0">
+
+    <div class="glass-card p-8 rounded-2xl w-full max-w-md transition-all duration-300 transform hover:scale-[1.01]">
+
+        <h2 id="loginTitle" class="text-2xl font-bold text-center text-gray-800 mb-6 tracking-wide">
+            Student Login
+        </h2>
+
+        <div class="flex justify-center space-x-2 mb-6 bg-gray-100 p-1 rounded-xl">
+            <button type="button" id="btnStudent" onclick="switchRole('Student')"
+                    class="w-1/2 py-2.5 text-sm font-semibold rounded-lg transition-all bg-blue-600 text-white shadow-md">
+                Student
+            </button>
+            <button type="button" id="btnAdmin" onclick="switchRole('Admin')"
+                    class="w-1/2 py-2.5 text-sm font-semibold rounded-lg transition-all text-gray-600 hover:text-gray-800">
+                Admin
+            </button>
+        </div>
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="bg-red-100 border border-red-400 text-red-700 px-4 py-2 rounded-lg text-sm mb-4 text-center font-medium">
+                @ViewBag.Error
+            </div>
+        }
+
+        <form asp-action="Login" asp-controller="Auth" method="post" class="space-y-4">
+            <input type="hidden" id="selectedRole" name="role" value="Student" />
+
+            <div>
+                <label class="block text-sm font-medium text-gray-700">Username</label>
+                <input type="text" name="username" placeholder="Enter username" required
+                       class="mt-1 block w-full p-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-none transition-all text-sm" />
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium text-gray-700">Password</label>
+                <input type="password" name="password" placeholder="Enter password" required
+                       class="mt-1 block w-full p-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-none transition-all text-sm" />
+            </div>
+
+            <button type="submit" class="w-full bg-blue-600 text-white p-2.5 rounded-xl hover:bg-blue-700 transition font-semibold shadow-md mt-2">
+                Sign In
+            </button>
+        </form>
+
+        <div id="signupContainer" class="mt-5 text-center">
+            <p class="text-sm text-gray-600">
+                Create an account
+                <a asp-action="Register" asp-controller="Auth" class="text-blue-600 hover:underline font-semibold">
+                    Sign Up 
+                </a>
+            </p>
+        </div>
+
+    </div>
+
+    <script>
+        function switchRole(role) {
+        const btnStudent = document.getElementById('btnStudent');
+        const btnAdmin = document.getElementById('btnAdmin');
+        const loginTitle = document.getElementById('loginTitle');
+        const selectedRole = document.getElementById('selectedRole');
+        const signupContainer = document.getElementById('signupContainer');
+
+        selectedRole.value = role;
+        loginTitle.innerText = role + " Login";
+
+        if (role === 'Student') {
+        btnStudent.className = "w-1/2 py-2.5 text-sm font-semibold rounded-lg transition-all bg-blue-600 text-white shadow-md";
+        btnAdmin.className = "w-1/2 py-2.5 text-sm font-semibold rounded-lg transition-all text-gray-600 hover:text-gray-800";
+        signupContainer.style.display = "block";
+        } else {
+        btnAdmin.className = "w-1/2 py-2.5 text-sm font-semibold rounded-lg transition-all bg-blue-600 text-white shadow-md";
+        btnStudent.className = "w-1/2 py-2.5 text-sm font-semibold rounded-lg transition-all text-gray-600 hover:text-gray-800";
+        signupContainer.style.display = "none";
+        }
+        }
+    </script>
+</body>
+</html>

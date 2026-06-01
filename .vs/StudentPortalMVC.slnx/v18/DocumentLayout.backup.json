@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|c:\\users\\kesha\\onedrive\\desktop\\studentportalmvc\\studentportalmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|solutionrelative:studentportalmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|c:\\users\\kesha\\onedrive\\desktop\\studentportalmvc\\studentportalmvc\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|solutionrelative:studentportalmvc\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|c:\\users\\kesha\\onedrive\\desktop\\studentportalmvc\\studentportalmvc\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|solutionrelative:studentportalmvc\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|c:\\users\\kesha\\onedrive\\desktop\\studentportalmvc\\studentportalmvc\\views\\student\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|solutionrelative:studentportalmvc\\views\\student\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|c:\\users\\kesha\\onedrive\\desktop\\studentportalmvc\\studentportalmvc\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|solutionrelative:studentportalmvc\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|c:\\users\\kesha\\onedrive\\desktop\\studentportalmvc\\studentportalmvc\\views\\student\\uploaddocument.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|solutionrelative:studentportalmvc\\views\\student\\uploaddocument.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|c:\\users\\kesha\\onedrive\\desktop\\studentportalmvc\\studentportalmvc\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|solutionrelative:studentportalmvc\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|c:\\users\\kesha\\onedrive\\desktop\\studentportalmvc\\studentportalmvc\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|solutionrelative:studentportalmvc\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|c:\\users\\kesha\\onedrive\\desktop\\studentportalmvc\\studentportalmvc\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|solutionrelative:studentportalmvc\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|c:\\users\\kesha\\onedrive\\desktop\\studentportalmvc\\studentportalmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|solutionrelative:studentportalmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|c:\\users\\kesha\\onedrive\\desktop\\studentportalmvc\\studentportalmvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|solutionrelative:studentportalmvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|c:\\users\\kesha\\onedrive\\desktop\\studentportalmvc\\studentportalmvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|solutionrelative:studentportalmvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|c:\\users\\kesha\\onedrive\\desktop\\studentportalmvc\\studentportalmvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AC0BFCD-73B5-2993-90C2-81B050D07554}|StudentPortalMVC\\StudentPortalMVC.csproj|solutionrelative:studentportalmvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 197,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "StudentPortalMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "StudentPortalMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T05:34:59.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "StudentPortalMVC\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "StudentPortalMVC\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T05:34:52.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "StudentPortalMVC\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "StudentPortalMVC\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAowCkAAACBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T17:30:36.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "StudentPortalMVC\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "StudentPortalMVC\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwEQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T17:07:28.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "StudentPortalMVC\\Views\\Auth\\Register.cshtml",
+              "ToolTip": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "StudentPortalMVC\\Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T09:13:07.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "StudentPortalMVC\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "StudentPortalMVC\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAFIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T09:05:10.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Views\\Student\\Profile.cshtml",
+              "RelativeDocumentMoniker": "StudentPortalMVC\\Views\\Student\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Views\\Student\\Profile.cshtml",
+              "RelativeToolTip": "StudentPortalMVC\\Views\\Student\\Profile.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T17:20:45.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "StudentPortalMVC\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "StudentPortalMVC\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAkwFYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T17:18:31.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UploadDocument.cshtml",
+              "DocumentMoniker": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Views\\Student\\UploadDocument.cshtml",
+              "RelativeDocumentMoniker": "StudentPortalMVC\\Views\\Student\\UploadDocument.cshtml",
+              "ToolTip": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Views\\Student\\UploadDocument.cshtml",
+              "RelativeToolTip": "StudentPortalMVC\\Views\\Student\\UploadDocument.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAGsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T17:13:34.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Program.cs",
+              "RelativeDocumentMoniker": "StudentPortalMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Program.cs",
+              "RelativeToolTip": "StudentPortalMVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T09:04:44.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "StudentPortalMVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\appsettings.json",
+              "RelativeToolTip": "StudentPortalMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-22T09:04:38.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "StudentPortalMVC\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "StudentPortalMVC\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T09:04:34.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "StudentPortalMVC\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\kesha\\OneDrive\\Desktop\\StudentPortalMVC\\StudentPortalMVC\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "StudentPortalMVC\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T09:04:26.637Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
